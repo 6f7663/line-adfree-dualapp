@@ -6,7 +6,10 @@
 
 - 移除廣告，提供更乾淨的介面體驗
 - 支援雙開，可與原版 LINE 並存使用
+- clone 版本名稱已改為 `LINEc`，方便與原版 LINE 區分
 - 提供可直接安裝的預先編譯 Release APK
+- 目前可透過 `xplineme.ACTION_MESSAGE` / `xplineme.ACTION_CHAT` 廣播，讓第三方 App 接收並整理訊息資料
+- 預設不會同步超過 30 分鐘以上的舊訊息
 
 ## 下載
 

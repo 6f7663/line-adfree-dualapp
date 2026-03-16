@@ -10,7 +10,10 @@ Integrated LINE build with ad removal and dual-app support.
 
 - Ad-free experience for a cleaner interface
 - Dual-app support for running alongside the original LINE app
+- The clone build is renamed to `LINEc` for easier distinction from the original LINE app
 - Prebuilt release APKs for easy installation
+- Broadcast support via `xplineme.ACTION_MESSAGE` and `xplineme.ACTION_CHAT` for third-party apps to receive and organize message data
+- By default, messages older than 30 minutes are not synchronized
 
 ## Download
 
